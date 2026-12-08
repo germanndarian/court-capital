@@ -2,7 +2,7 @@
 
 Weekday morning briefing on law, finance and AI: a newspaper-style iPhone app with Home Screen and Lock Screen widgets. The edition is written by a Claude scheduled task into Notion; the app reads it read-only into a SwiftData cache. No server.
 
-Full context (state, next steps, rules and decisions): the vault note `~/Documents/Projects/personal-os/projects/Court & Capital/Court & Capital.md`. Read it first when reachable. How the app works and setup: `README.md`.
+The project's notes, roadmap and guides live outside this repo; your global instructions say where to find them. How the app works and setup: `README.md`.
 
 ## Stack
 Swift 6, SwiftUI, WidgetKit, SwiftData, XcodeGen (`project.yml`), Notion API (read-only). iOS 18.0+, iPhone only. No third-party dependencies.
