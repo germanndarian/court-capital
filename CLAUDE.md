@@ -2,13 +2,10 @@
 
 # Court & Capital: Claude workflow
 
-Before starting, read the project note in the maintainer's personal OS:
-`~/Documents/Projects/personal-os/projects/Court & Capital/Court & Capital.md`.
-It has the current state, what's next, and the rules and decisions. The ideas
-list (`Court & Capital ideas.md`) is in the same folder. New docs go there too,
-not into the repo: this repo keeps only README.md, CLAUDE.md, AGENTS.md and
-`.claude/skills/`. Leave the sections marked `<!-- auto -->` alone, because the
-sync agent rewrites them from commits.
+The project's notes, roadmap and guides live outside this repo; your global
+instructions say where to find them. This repo keeps only README.md, CLAUDE.md,
+AGENTS.md and `.claude/skills/`. Leave the sections marked `<!-- auto -->`
+alone.
 
 How the app works and the setup are in README.md.
 
